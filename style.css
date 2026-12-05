@@ -1,0 +1,23 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  
+}
+header {
+    color: white;
+    display: flex;
+    justify-content: flex-end;
+}
+body {
+    background-color: #363333;
+}
+footer {
+    background-color: #948c8b;
+    color: #ffffff;
+}
+main {
+   color: gray; 
+}
+a {
+    color: white;
+}
