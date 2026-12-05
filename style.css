@@ -7,6 +7,7 @@ header {
     color: white;
     display: flex;
     justify-content: flex-end;
+    background-color: #8c8c8c;
 }
 body {
     background-color: #363333;
@@ -20,4 +21,7 @@ main {
 }
 a {
     color: white;
+}
+img {
+    border-radius: 30px;
 }
